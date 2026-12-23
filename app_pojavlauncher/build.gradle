@@ -112,7 +112,8 @@ android {
     }
 
     defaultConfig {
-        applicationId "net.kdt.pojavlaunch"
+                applicationId "com.ujwhsuej.novapexlauncher"
+        
         minSdkVersion 21
         targetSdkVersion 34
         versionCode getDateSeconds()
@@ -127,10 +128,11 @@ android {
             minifyEnabled false
             shrinkResources false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.customDebug
-            resValue 'string', 'application_package', 'net.kdt.pojavlaunch.debug'
-            resValue 'string', 'storageProviderAuthorities', 'net.kdt.pojavlaunch.scoped.gamefolder.debug'
-            resValue 'string', 'shareProviderAuthority', 'net.kdt.pojavlaunch.scoped.controlfolder.debug'
+                        signingConfig signingConfigs.customDebug
+            resValue 'string', 'application_package', 'com.ujwhsuej.novapexlauncher.debug'
+            resValue 'string', 'storageProviderAuthorities', 'com.ujwhsuej.novapexlauncher.scoped.gamefolder.debug'
+            resValue 'string', 'shareProviderAuthority', 'com.ujwhsuej.novapexlauncher.scoped.controlfolder.debug'
+            
         }
         proguard {
             initWith debug
@@ -149,8 +151,9 @@ android {
             // defaultConfig already set
             // multiDexEnabled = true
             // debuggable = true
-            resValue 'string', 'storageProviderAuthorities', 'net.kdt.pojavlaunch.scoped.gamefolder'
-            resValue 'string', 'application_package', 'net.kdt.pojavlaunch'
+                        resValue 'string', 'storageProviderAuthorities', 'com.ujwhsuej.novapexlauncher.scoped.gamefolder'
+            resValue 'string', 'application_package', 'com.ujwhsuej.novapexlauncher'
+            
         }
         gplay {
             initWith release
