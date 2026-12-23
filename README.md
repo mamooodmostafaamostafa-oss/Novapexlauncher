@@ -4,7 +4,7 @@
 # 🚀 NovapexLauncher
 
 **A powerful, fast, and customized Minecraft: Java Edition launcher for Android.**  
-*Developed and maintained by **ujefisuej**.*
+*Developed and maintained by **ujwhsuej**.*
 
 [![Discord](https://shields.io)](https://discord.gg)
 [![GitHub Downloads](https://shields.io)](https://github.com)
@@ -25,7 +25,7 @@
 ## 💬 Community & Support
 Join our official Discord server to get the latest updates, share custom control layouts, report bugs, and chat with other players!
 
-👉 **[Click here to join the NovapexLauncher Discord Server](https://discord.gg)**
+👉 **[Click here to join the NovapexLauncher Discord Server](https://discord.gg/3CwyyYrHx)**
 
 ---
 
@@ -37,5 +37,5 @@ Join our official Discord server to get the latest updates, share custom control
 ---
 
 ## ⚖️ Credits & License
-* **Creator & Maintainer:** [ujefisuej](https://github.com)
+* **Creator & Maintainer:** [ujwhsuej](https://github.com)
 * Built upon the open-source foundation of PojavLauncher, licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
